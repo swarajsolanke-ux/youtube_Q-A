@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YouTube Q&A</title>
+    <link rel="stylesheet" href="popup.css">
+
+    <script src="marked.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>YouTube Q&A</h1>
+            <div id="status" class="status">Ready</div>
+        </header>
+
+        <div id="chat-history" class="chat-history">
+            <div class="message bot-message">
+                Hi! Ask me anything about this video.
+            </div>
+        </div>
+
+        <div class="input-area">
+            <input type="text" id="question-input" placeholder="Type your question..." autocomplete="off">
+            <button id="send-btn">Send</button>
+        </div>
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+</html>
