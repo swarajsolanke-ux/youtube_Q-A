@@ -133,6 +133,3 @@ Processes a question for a specific video.
 
 Contributions are welcome! Please fork the repository and create a pull request for any feature updates or bug fixes.
 
----
-
-Made with ❤️ by [Your Name]
