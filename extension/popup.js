@@ -45,17 +45,18 @@ document.addEventListener('DOMContentLoaded', async () => {
         sendBtn.disabled = true;
         
         const loadingId = addLoadingIndicator();
-
+        payload={
+            video_id: videoId,
+            question: question
+        }
+        console.log("Sending payload:",payload);
         try {
             const response = await fetch('http://localhost:8080/ask', {
                 method: 'POST',
                 headers: {
                     'Content-Type': 'application/json',
                 },
-                body: JSON.stringify({
-                    video_id: videoId,
-                    question: question
-                })
+                body: JSON.stringify(payload)
             });
 
             if (!response.ok) {

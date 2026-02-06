@@ -29,7 +29,7 @@ class QueryRequest(BaseModel):
 def fetch_transcript(video_id):
     try:
         transcript = YouTubeTranscriptApi()
-        transcript = transcript.fetch(video_id=video_id, languages=['en'])
+        transcript = transcript.fetch(video_id=video_id, languages=['en','hi'])
         print(transcript)
         final_text = " ".join((t.text for t in transcript.snippets))
         print(final_text)
